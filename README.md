@@ -1,10 +1,9 @@
 # AWS-LOAD-BALANCER
-AWS LOAD BALANCER
 AWS-LOAD-BALANCER
 AIM
 To use Elastic Load Balancing (ELB) and Auto Scaling services to load balance and automatically scale an AWS infrastructure.
 
-ALGORITHM
+# ALGORITHM
 Step 1: Create an AMI for Auto Scaling
 Open the EC2 console, confirm that Web Server 1 is running (2/2 status checks passed), select the instance, and choose Actions → Image and templates → Create image. Name it "WebServerAMI" and create it. This AMI will be used to launch identical instances later.
 
